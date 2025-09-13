@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "185839467499",
+    "project_id": "updated-driverapp-master",
+    "storage_bucket": "updated-driverapp-master.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185839467499:android:1c5ea6201e14de49daf7ae",
+        "android_client_info": {
+          "package_name": "com.example.driverapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoGhlGUuglicWZdL3lqIvNeFT-muQxknM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
